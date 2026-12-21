@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Base style resets and scrollbars */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+/* Custom scrollbars for dark look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(12, 5, 32, 0.95);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(144, 85, 255, 0.35);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(144, 85, 255, 0.7);
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #080315;
+}
+
+/* Smooth ambient animations */
+@keyframes pulseGlow {
+  0%, 100% {
+    transform: scale(1) translate(0px, 0px);
+    opacity: 0.4;
+  }
+  50% {
+    transform: scale(1.15) translate(15px, -15px);
+    opacity: 0.7;
+  }
+}
+
+@keyframes pulseGlowReverse {
+  0%, 100% {
+    transform: scale(1.1) translate(0px, 0px);
+    opacity: 0.4;
+  }
+  50% {
+    transform: scale(0.95) translate(-15px, 15px);
+    opacity: 0.6;
+  }
+}
+
+@keyframes floatElement {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(1deg);
+  }
+}
+
+@keyframes floatElementSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(-1deg);
+  }
+}
+
+.animate-glow-pulse {
+  animation: pulseGlow 8s ease-in-out infinite;
+}
+
+.animate-glow-pulse-reverse {
+  animation: pulseGlowReverse 10s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: floatElement 6s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: floatElementSlow 8s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+

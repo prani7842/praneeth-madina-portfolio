@@ -1,0 +1,6 @@
+{
+  "name": "Praneeth Madina Portfolio",
+  "description": "Interactive and modern developer portfolio website for Praneeth Madina, built with React, Tailwind CSS, and Motion, featuring a Project Gallery, Certifications tab, and Guestbook terminal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
